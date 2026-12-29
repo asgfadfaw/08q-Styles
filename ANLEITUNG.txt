@@ -1,0 +1,16 @@
+08q_ styles (Minecraft 1.21.11, Fabric)
+
+JAR BAUEN (ohne Installation, ueber GitHub)
+1. Auf github.com ein neues Repository anlegen.
+2. Den INHALT dieses Ordners hochladen (inklusive Ordner .github).
+3. Reiter "Actions" -> Lauf "build" oeffnen -> unter "Artifacts" 08q_styles laden und entpacken.
+
+Alternativ am PC: JDK 21 und Gradle 9.2.1 installieren, im Ordner "gradle build".
+Die JAR liegt dann in build/libs.
+
+INSTALLIEREN (NoRisk Client, 1.21.11)
+1. 08q_styles-1.0.0.jar in die Mods ziehen.
+2. Fabric API muss aktiv sein.
+3. Fuer die Skys zusaetzlich die Mod "Skyboxify" (1.21.11, Fabric) hinzufuegen.
+4. Im Spiel: Optionen -> Ressourcenpakete -> einen 08q_-Style aktivieren (nur einen).
+   Neonblau ist beim ersten Start schon an.
